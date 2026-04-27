@@ -1,0 +1,61 @@
+img{
+    display: block;
+    width: 380px;
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 10px;
+    border-width: 3px;
+    border-color: black;
+    border: 3px solid black;
+}
+p {  /* the code to make the comments similair to the picture  */
+    display: block;
+    flex-direction: column;
+    align-items: center;
+    font-size: 18px;  
+    max-width: 386px; 
+    margin-left: auto; 
+    margin-right: auto;
+    text-align: center; 
+    font: italic small sans-serif;
+}
+input{
+    display: block;
+    border: 3px solid #222222;
+    border-radius: 1px;
+    margin-top: 0;
+    margin-left: auto;
+    margin-right: auto;
+    border-width: 3px;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    color: grey;
+    font-weight: bold;
+    text-align: center;
+}
+h1{
+    display: block;
+    color: #121212;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center; 
+    
+}  
+button {
+    display: block;
+    width: 250px;
+    margin-top: 0;
+    color: white;
+    background: #121212;
+    border: 3px solid #222222;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-weight: bold;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
